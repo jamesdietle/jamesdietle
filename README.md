@@ -1,40 +1,39 @@
 # Hi, I'm James Dietle
 
-Hacker, veteran and Harvard Business School alum. I work on the defensive side of security: writing detections, cleaning up vulnerability and malware data, and using machine learning to find malware.
+Hacker, Navy veteran and Harvard Business School alum. I lead and develop security engineers, and in my own time I work on the defensive side: detections, vulnerability and malware data, and the open-source tools defenders rely on.
 
 ## Good Samaritan
 
-My daily practice: every day I go out looking for an open-source security project that could use a hand. I pick a small, unclaimed issue, fix it, test it and send the pull request. Some days it's a detection rule, some days a wrong advisory or a dependency CVE. The table below is what that practice has turned up lately.
+Every day I look for an open-source security project that could use a hand. I pick a small, unclaimed issue, fix it, test it and send the pull request. Everything below came out of that practice.
 
-## What I work on
+## Some things I've done
 
-- **Detection engineering:** log parsers and brute-force scenarios for CrowdSec
-- **Vulnerability and malware intelligence:** fixes to the GitHub Advisory Database and OpenSSF Malicious Packages
-- **Application security:** contributions to OWASP ZAP
-- **AI security:** dependency and CVE fixes for MITRE ATLAS tooling
-- **ML for malware:** feature engineering and classification experiments
+### Detection engineering
+- [Kept more open-appsec log fields as event metadata](https://github.com/crowdsecurity/hub/pull/2096) in CrowdSec Hub, so alerts carry the context analysts need. **Merged.**
+- [Added a GridDB log parser and brute-force scenario, with tests](https://github.com/crowdsecurity/hub/pull/2088). In review.
+- [Taught the Baikal parser to catch failed logins in nginx FastCGI error logs](https://github.com/crowdsecurity/hub/pull/2100). In review.
+- [Added a lint check that fails on duplicate keys in Hub data files](https://github.com/crowdsecurity/hub/pull/2101). In review.
 
-## Recent open-source contributions
+### Secrets and supply chain
+- [Added a DeepInfra API key detector to TruffleHog](https://github.com/trufflesecurity/trufflehog/pull/5790). In review.
+- [Recorded a republished malicious crate version for MAL-2026-14333](https://github.com/ossf/malicious-packages/pull/2023) in OpenSSF Malicious Packages. In review.
+- [Fixed CVE-2026-12765 (Langflow SSRF) in MITRE ATLAS agent dependencies](https://github.com/mitre-atlas/atlas-knowledge-base-agent/pull/3). In review.
 
-| Project | Contribution |
-|---|---|
-| [crowdsecurity/hub](https://github.com/crowdsecurity/hub/pull/2096) | Kept more open-appsec log fields as event metadata (merged) |
-| [crowdsecurity/hub](https://github.com/crowdsecurity/hub/pull/2088) | New GridDB parser and brute-force scenario with tests |
-| [crowdsecurity/hub](https://github.com/crowdsecurity/hub/pull/2100) | Parse Baikal failed logins from nginx FastCGI error logs |
-| [github/advisory-database](https://github.com/github/advisory-database/pull/13331) | Corrected the affected package for CVE-2017-7543 |
-| [ossf/malicious-packages](https://github.com/ossf/malicious-packages/pull/2023) | Documented a republished version for MAL-2026-14333 |
-| [mitre-atlas/atlas-knowledge-base-agent](https://github.com/mitre-atlas/atlas-knowledge-base-agent/pull/3) | Fixed CVE-2026-12765 (langflow SSRF) in dependencies |
-| [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy/pull/9639) | UI text consistency fix |
-| [fastai/fastai](https://github.com/fastai/fastai/pull/1973) | Memory-reduction helper for large datasets (merged) |
+### Vulnerability data and AppSec
+- [Corrected the affected package on the GitHub advisory for CVE-2017-7543](https://github.com/github/advisory-database/pull/13331). In review.
+- [Title-case consistency fixes in OWASP ZAP](https://github.com/zaproxy/zaproxy/pull/9639). In review.
+
+### Machine learning for security
+- [MalwareResearch](https://github.com/jamesdietle/MalwareResearch): a walkthrough of machine learning for malware classification, from Kaggle malware data to YARA vs. ML features and CodeBERT.
+- [Memory-reduction helper for large datasets in fastai](https://github.com/fastai/fastai/pull/1973). **Merged.**
+- [fast.ai notebooks](https://github.com/jamesdietle/fastaipart1v2) that others have starred and forked.
+
+### Tools I've built
+- [Fanger](https://github.com/jamesdietle/Fanger): defang and refang indicators of compromise so threat intel can be shared safely.
+- [Testing](https://github.com/jamesdietle/Testing): harmless EICAR-style test files for checking that detection tools fire.
+- [Cornbadge](https://github.com/jamesdietle/Cornbadge): an ATTiny85 #badgelife conference badge to get people hacking hardware.
 
 [All my pull requests](https://github.com/search?q=author%3Ajamesdietle+is%3Apr&type=pullrequests)
-
-## Projects
-
-- [MalwareResearch](https://github.com/jamesdietle/MalwareResearch): machine learning for malware classification, from Kaggle malware data to YARA vs. ML features and CodeBERT
-- [Fanger](https://github.com/jamesdietle/Fanger): defang and refang indicators of compromise for safe sharing
-- [Cornbadge](https://github.com/jamesdietle/Cornbadge): ATTiny85 #badgelife conference badge
-- [fast.ai notebooks](https://github.com/jamesdietle/fastaipart1v2): course work that others have starred and forked
 
 ## Get in touch
 
